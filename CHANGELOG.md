@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.2](https://github.com/ei-show/slack-send-message/compare/v1.2.1...v1.2.2) (2026-12-06)
+
+
+### Bug Fixes
+
+* **ci:** correct Dependabot metadata action SHA ([565092b](https://github.com/ei-show/slack-send-message/commit/565092b9aabc5e133f7ed486fc8f0164f816c4ff))
+* **ci:** correct Dependabot metadata action SHA ([51cbb69](https://github.com/ei-show/slack-send-message/commit/51cbb6974ccd9c0813bf2dfc663ce1f94768a259))
+
 ## [1.2.1](https://github.com/ei-show/slack-send-message/compare/v1.2.0...v1.2.1) (2026-01-31)
 
 
