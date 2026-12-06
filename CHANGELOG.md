@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.3](https://github.com/ei-show/slack-send-message/compare/v1.2.2...v1.2.3) (2026-12-06)
+
+
+### Bug Fixes
+
+* **docker:** align builder with Go 1.25 requirement ([6c79f49](https://github.com/ei-show/slack-send-message/commit/6c79f491ee7633485e97240d32c685d537c4857b))
+* **docker:** align builder with Go 1.25 requirement ([db333b5](https://github.com/ei-show/slack-send-message/commit/db333b53ad44433ff545e1955fd728542722e685))
+
 ## [1.2.2](https://github.com/ei-show/slack-send-message/compare/v1.2.1...v1.2.2) (2026-12-06)
 
 
