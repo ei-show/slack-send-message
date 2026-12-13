@@ -1,9 +1,9 @@
 module github.com/ei-show/slack-send-message
 
-go 1.25
+go 1.26
 
 require (
-	github.com/slack-go/slack v0.27.0
+	github.com/slack-go/slack v0.36.0
 	github.com/spf13/cobra v1.10.2
 )
 
